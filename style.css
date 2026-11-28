@@ -500,3 +500,85 @@ footer a {
     color: var(--blue);
     text-decoration: underline;
 }
+
+/* ===== CERTIFICATIONS & ACHIEVEMENTS ===== */
+
+#certifications {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+#certifications .section-title {
+    margin-bottom: 45px;
+    color: #35baff;
+    font-size: 38px;
+}
+
+.certifications-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.certification-card {
+    background: linear-gradient(145deg, #14243d, #101a2e);
+    border: 1px solid #263c5c;
+    border-radius: 15px;
+    padding: 28px 20px;
+    transition: 0.3s ease;
+}
+
+.certification-card:hover {
+    transform: translateY(-7px);
+    border-color: #35baff;
+    box-shadow: 0 8px 25px rgba(53, 186, 255, 0.15);
+}
+
+.certification-card h3 {
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.certification-card p {
+    color: #b8c5d9;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.view-certificate {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 9px 16px;
+    background: linear-gradient(90deg, #1688e8, #27c3e8);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.view-certificate:hover {
+    transform: scale(1.05);
+    color: #ffffff;
+}
+
+/* Responsive design */
+@media (max-width: 900px) {
+    .certifications-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .certifications-container {
+        grid-template-columns: 1fr;
+    }
+
+    #certifications .section-title {
+        font-size: 29px;
+    }
+}
